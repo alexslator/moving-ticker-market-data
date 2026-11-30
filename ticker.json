@@ -1,0 +1,96 @@
+{
+ "asof": "2026-11-27",
+ "asof_label": "27 Nov 2026",
+ "items": [
+  {
+   "name": "RWS",
+   "symbol": "RWS",
+   "price": "132.40",
+   "currency": "GBp",
+   "change": "-0.80",
+   "pct": -0.6,
+   "ytd": 56.5
+  },
+  {
+   "name": "Appen",
+   "symbol": "APX",
+   "price": "1.29",
+   "currency": "AUD",
+   "change": "+0.06",
+   "pct": 4.88,
+   "ytd": 50.0
+  },
+  {
+   "name": "Honyaku Center",
+   "symbol": "2483",
+   "price": "1,898",
+   "currency": "JPY",
+   "change": "+4",
+   "pct": 0.21,
+   "ytd": 0.32
+  },
+  {
+   "name": "ZOO Digital",
+   "symbol": "ZOO",
+   "price": "14.00",
+   "currency": "GBp",
+   "change": "+0.00",
+   "pct": 0.0,
+   "ytd": 40.0
+  },
+  {
+   "name": "MetaReal",
+   "symbol": "6182",
+   "price": "397",
+   "currency": "JPY",
+   "change": "+4",
+   "pct": 1.02,
+   "ytd": -7.24
+  },
+  {
+   "name": "AI Media",
+   "symbol": "AIM",
+   "price": "0.225",
+   "currency": "AUD",
+   "change": "+0.005",
+   "pct": 2.27,
+   "ytd": -71.88
+  },
+  {
+   "name": "VQS",
+   "symbol": "VQS",
+   "price": "0.0700",
+   "currency": "CAD",
+   "change": "+0.0000",
+   "pct": 0.0,
+   "ytd": -65.0
+  },
+  {
+   "name": "Crestec",
+   "symbol": "7812",
+   "price": "2,127",
+   "currency": "JPY",
+   "change": "+8",
+   "pct": 0.38,
+   "ytd": 6.35
+  },
+  {
+   "name": "OneMeta",
+   "symbol": "ONEI",
+   "price": "0.111",
+   "currency": "USD",
+   "change": "-0.037",
+   "pct": -25.02,
+   "ytd": -51.89
+  },
+  {
+   "name": "MSCI World",
+   "symbol": "URTH",
+   "price": "197.66",
+   "currency": "USD",
+   "change": "+3.11",
+   "pct": 1.6,
+   "ytd": 5.98
+  }
+ ]
+}
