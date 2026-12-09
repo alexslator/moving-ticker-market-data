@@ -1,59 +1,59 @@
 {
- "asof": "2026-12-07",
- "asof_label": "7 Dec 2026",
+ "asof": "2026-12-08",
+ "asof_label": "8 Dec 2026",
  "items": [
   {
    "name": "RWS",
    "symbol": "RWS",
-   "price": "136.70",
+   "price": "140.70",
    "currency": "GBp",
-   "change": "+0.60",
-   "pct": 0.44,
-   "ytd": 61.58
+   "change": "+4.00",
+   "pct": 2.93,
+   "ytd": 66.31
   },
   {
    "name": "Appen",
    "symbol": "APX",
-   "price": "1.40",
+   "price": "1.42",
    "currency": "AUD",
-   "change": "+0.08",
-   "pct": 6.06,
-   "ytd": 62.79
+   "change": "+0.02",
+   "pct": 1.79,
+   "ytd": 65.7
   },
   {
    "name": "Honyaku Center",
    "symbol": "2483",
-   "price": "1,925",
+   "price": "1,922",
    "currency": "JPY",
-   "change": "+2",
-   "pct": 0.1,
-   "ytd": 1.74
+   "change": "-3",
+   "pct": -0.16,
+   "ytd": 1.59
   },
   {
    "name": "ZOO Digital",
    "symbol": "ZOO",
-   "price": "13.00",
+   "price": "12.50",
    "currency": "GBp",
    "change": "-0.50",
-   "pct": -3.7,
-   "ytd": 30.0
+   "pct": -3.85,
+   "ytd": 25.0
   },
   {
    "name": "MetaReal",
    "symbol": "6182",
-   "price": "396",
+   "price": "398",
    "currency": "JPY",
-   "change": "-3",
-   "pct": -0.75,
-   "ytd": -7.48
+   "change": "+2",
+   "pct": 0.51,
+   "ytd": -7.01
   },
   {
    "name": "AI Media",
    "symbol": "AIM",
    "price": "0.220",
    "currency": "AUD",
-   "change": "-0.005",
-   "pct": -2.22,
+   "change": "+0.000",
+   "pct": 0.0,
    "ytd": -72.5
   },
   {
@@ -68,29 +68,29 @@
   {
    "name": "Crestec",
    "symbol": "7812",
-   "price": "2,136",
+   "price": "2,135",
    "currency": "JPY",
-   "change": "+1",
-   "pct": 0.05,
-   "ytd": 6.8
+   "change": "-1",
+   "pct": -0.05,
+   "ytd": 6.75
   },
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.140",
+   "price": "0.110",
    "currency": "USD",
-   "change": "-0.000",
-   "pct": -0.07,
-   "ytd": -39.15
+   "change": "-0.030",
+   "pct": -21.3,
+   "ytd": -52.11
   },
   {
    "name": "MSCI World",
    "symbol": "URTH",
-   "price": "196.75",
+   "price": "197.58",
    "currency": "USD",
-   "change": "-1.50",
-   "pct": -0.76,
-   "ytd": 5.49
+   "change": "+0.83",
+   "pct": 0.42,
+   "ytd": 5.94
   }
  ]
 }
