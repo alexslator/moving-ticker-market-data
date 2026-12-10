@@ -5,11 +5,11 @@
   {
    "name": "RWS",
    "symbol": "RWS",
-   "price": "140.70",
+   "price": "143.70",
    "currency": "GBp",
-   "change": "+0.00",
-   "pct": 0.0,
-   "ytd": 66.31
+   "change": "+3.00",
+   "pct": 2.13,
+   "ytd": 69.86
   },
   {
    "name": "Appen",
@@ -77,11 +77,11 @@
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.110",
+   "price": "0.109",
    "currency": "USD",
-   "change": "+0.000",
-   "pct": 0.0,
-   "ytd": -52.11
+   "change": "-0.001",
+   "pct": -1.34,
+   "ytd": -52.75
   },
   {
    "name": "MSCI World",
