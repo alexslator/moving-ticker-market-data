@@ -5,11 +5,11 @@
   {
    "name": "RWS",
    "symbol": "RWS",
-   "price": "138.10",
+   "price": "140.00",
    "currency": "GBp",
-   "change": "+0.00",
-   "pct": 0.0,
-   "ytd": 63.24
+   "change": "+1.90",
+   "pct": 1.38,
+   "ytd": 65.48
   },
   {
    "name": "Appen",
@@ -32,11 +32,11 @@
   {
    "name": "ZOO Digital",
    "symbol": "ZOO",
-   "price": "12.50",
+   "price": "12.75",
    "currency": "GBp",
-   "change": "+0.00",
-   "pct": 0.0,
-   "ytd": 25.0
+   "change": "+0.25",
+   "pct": 2.0,
+   "ytd": 27.5
   },
   {
    "name": "MetaReal",
@@ -77,11 +77,11 @@
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.109",
+   "price": "0.0947",
    "currency": "USD",
-   "change": "+0.000",
-   "pct": 0.0,
-   "ytd": -52.41
+   "change": "-0.0147",
+   "pct": -13.46,
+   "ytd": -58.82
   },
   {
    "name": "MSCI World",
