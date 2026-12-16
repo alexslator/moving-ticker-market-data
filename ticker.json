@@ -1,60 +1,60 @@
 {
- "asof": "2026-12-11",
- "asof_label": "11 Dec 2026",
+ "asof": "2026-12-15",
+ "asof_label": "15 Dec 2026",
  "items": [
   {
    "name": "RWS",
    "symbol": "RWS",
    "price": "140.00",
    "currency": "GBp",
-   "change": "+1.90",
-   "pct": 1.38,
+   "change": "+0.00",
+   "pct": 0.0,
    "ytd": 65.48
   },
   {
    "name": "Appen",
    "symbol": "APX",
-   "price": "1.61",
+   "price": "1.62",
    "currency": "AUD",
-   "change": "+0.06",
-   "pct": 3.87,
-   "ytd": 87.21
+   "change": "-0.00",
+   "pct": -0.31,
+   "ytd": 88.95
   },
   {
    "name": "Honyaku Center",
    "symbol": "2483",
-   "price": "1,928",
+   "price": "1,953",
    "currency": "JPY",
-   "change": "-23",
-   "pct": -1.18,
-   "ytd": 1.9
+   "change": "-7",
+   "pct": -0.36,
+   "ytd": 3.22
   },
   {
    "name": "ZOO Digital",
    "symbol": "ZOO",
-   "price": "12.75",
+   "price": "13.50",
    "currency": "GBp",
-   "change": "+0.25",
-   "pct": 2.0,
-   "ytd": 27.5
+   "change": "+0.00",
+   "pct": 0.0,
+   "ytd": 35.0
   },
   {
    "name": "MetaReal",
    "symbol": "6182",
-   "price": "392",
+   "price": "382",
    "currency": "JPY",
-   "change": "+2",
-   "pct": 0.51,
-   "ytd": -8.41
+   "change": "-2",
+   "pct": -0.52,
+   "ytd": -10.75
   },
   {
    "name": "AI Media",
    "symbol": "AIM",
-   "price": "0.230",
+   "price": "0.235",
    "currency": "AUD",
-   "change": "+0.000",
-   "pct": 0.0,
-   "ytd": -71.25
+   "change": "+0.005",
+   "pct": 2.17,
+   "ytd": -70.63
   },
   {
    "name": "VQS",
@@ -68,29 +68,29 @@
   {
    "name": "Crestec",
    "symbol": "7812",
-   "price": "2,220",
+   "price": "2,439",
    "currency": "JPY",
-   "change": "+35",
-   "pct": 1.6,
-   "ytd": 11.0
+   "change": "+152",
+   "pct": 6.65,
+   "ytd": 21.95
   },
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.0947",
+   "price": "0.104",
    "currency": "USD",
-   "change": "-0.0147",
-   "pct": -13.46,
-   "ytd": -58.82
+   "change": "+0.000",
+   "pct": 0.0,
+   "ytd": -54.76
   },
   {
    "name": "MSCI World",
    "symbol": "URTH",
-   "price": "192.16",
+   "price": "189.96",
    "currency": "USD",
-   "change": "+0.42",
-   "pct": 0.22,
-   "ytd": 3.03
+   "change": "+0.00",
+   "pct": 0.0,
+   "ytd": 1.85
   }
  ]
 }
