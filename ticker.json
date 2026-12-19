@@ -1,33 +1,33 @@
 {
- "asof": "2026-12-17",
- "asof_label": "17 Dec 2026",
+ "asof": "2026-12-18",
+ "asof_label": "18 Dec 2026",
  "items": [
   {
    "name": "RWS",
    "symbol": "RWS",
-   "price": "129.70",
+   "price": "127.90",
    "currency": "GBp",
-   "change": "+5.70",
-   "pct": 4.6,
-   "ytd": 53.31
+   "change": "-1.80",
+   "pct": -1.39,
+   "ytd": 51.18
   },
   {
    "name": "Appen",
    "symbol": "APX",
-   "price": "1.64",
+   "price": "1.77",
    "currency": "AUD",
-   "change": "+0.00",
-   "pct": 0.0,
-   "ytd": 90.7
+   "change": "+0.13",
+   "pct": 7.93,
+   "ytd": 105.81
   },
   {
    "name": "Honyaku Center",
    "symbol": "2483",
-   "price": "1,958",
+   "price": "1,950",
    "currency": "JPY",
-   "change": "+7",
-   "pct": 0.36,
-   "ytd": 3.49
+   "change": "-8",
+   "pct": -0.41,
+   "ytd": 3.07
   },
   {
    "name": "ZOO Digital",
@@ -41,11 +41,11 @@
   {
    "name": "MetaReal",
    "symbol": "6182",
-   "price": "377",
+   "price": "369",
    "currency": "JPY",
-   "change": "+2",
-   "pct": 0.53,
-   "ytd": -11.92
+   "change": "-8",
+   "pct": -2.12,
+   "ytd": -13.79
   },
   {
    "name": "AI Media",
@@ -68,29 +68,29 @@
   {
    "name": "Crestec",
    "symbol": "7812",
-   "price": "2,496",
+   "price": "2,550",
    "currency": "JPY",
-   "change": "-59",
-   "pct": -2.31,
-   "ytd": 24.8
+   "change": "+54",
+   "pct": 2.16,
+   "ytd": 27.5
   },
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.0911",
+   "price": "0.0773",
    "currency": "USD",
-   "change": "-0.0188",
-   "pct": -17.11,
-   "ytd": -60.37
+   "change": "-0.0138",
+   "pct": -15.15,
+   "ytd": -66.38
   },
   {
    "name": "MSCI World",
    "symbol": "URTH",
-   "price": "193.52",
+   "price": "195.71",
    "currency": "USD",
-   "change": "+5.46",
-   "pct": 2.9,
-   "ytd": 3.76
+   "change": "+2.19",
+   "pct": 1.13,
+   "ytd": 4.93
   }
  ]
 }
