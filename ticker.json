@@ -1,33 +1,33 @@
 {
- "asof": "2026-12-18",
- "asof_label": "18 Dec 2026",
+ "asof": "2026-12-21",
+ "asof_label": "21 Dec 2026",
  "items": [
   {
    "name": "RWS",
    "symbol": "RWS",
-   "price": "127.90",
+   "price": "128.90",
    "currency": "GBp",
-   "change": "-1.80",
-   "pct": -1.39,
-   "ytd": 51.18
+   "change": "+1.00",
+   "pct": 0.78,
+   "ytd": 52.36
   },
   {
    "name": "Appen",
    "symbol": "APX",
-   "price": "1.77",
+   "price": "1.82",
    "currency": "AUD",
-   "change": "+0.13",
-   "pct": 7.93,
-   "ytd": 105.81
+   "change": "+0.05",
+   "pct": 2.82,
+   "ytd": 111.63
   },
   {
    "name": "Honyaku Center",
    "symbol": "2483",
-   "price": "1,950",
+   "price": "1,959",
    "currency": "JPY",
-   "change": "-8",
-   "pct": -0.41,
-   "ytd": 3.07
+   "change": "+9",
+   "pct": 0.46,
+   "ytd": 3.54
   },
   {
    "name": "ZOO Digital",
@@ -41,20 +41,20 @@
   {
    "name": "MetaReal",
    "symbol": "6182",
-   "price": "369",
+   "price": "383",
    "currency": "JPY",
-   "change": "-8",
-   "pct": -2.12,
-   "ytd": -13.79
+   "change": "+14",
+   "pct": 3.79,
+   "ytd": -10.51
   },
   {
    "name": "AI Media",
    "symbol": "AIM",
-   "price": "0.230",
+   "price": "0.215",
    "currency": "AUD",
-   "change": "+0.000",
-   "pct": 0.0,
-   "ytd": -71.25
+   "change": "-0.015",
+   "pct": -6.52,
+   "ytd": -73.12
   },
   {
    "name": "VQS",
@@ -68,29 +68,29 @@
   {
    "name": "Crestec",
    "symbol": "7812",
-   "price": "2,550",
+   "price": "2,546",
    "currency": "JPY",
-   "change": "+54",
-   "pct": 2.16,
-   "ytd": 27.5
+   "change": "-4",
+   "pct": -0.16,
+   "ytd": 27.3
   },
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.0773",
+   "price": "0.0733",
    "currency": "USD",
-   "change": "-0.0138",
-   "pct": -15.15,
-   "ytd": -66.38
+   "change": "-0.0040",
+   "pct": -5.17,
+   "ytd": -68.12
   },
   {
    "name": "MSCI World",
    "symbol": "URTH",
-   "price": "195.71",
+   "price": "197.25",
    "currency": "USD",
-   "change": "+2.19",
-   "pct": 1.13,
-   "ytd": 4.93
+   "change": "+1.54",
+   "pct": 0.79,
+   "ytd": 5.76
   }
  ]
 }
