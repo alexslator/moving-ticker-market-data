@@ -1,33 +1,33 @@
 {
- "asof": "2026-12-22",
- "asof_label": "22 Dec 2026",
+ "asof": "2026-12-23",
+ "asof_label": "23 Dec 2026",
  "items": [
   {
    "name": "RWS",
    "symbol": "RWS",
-   "price": "129.70",
+   "price": "129.00",
    "currency": "GBp",
-   "change": "+0.80",
-   "pct": 0.62,
-   "ytd": 53.31
+   "change": "-0.70",
+   "pct": -0.54,
+   "ytd": 52.48
   },
   {
    "name": "Appen",
    "symbol": "APX",
    "price": "1.85",
    "currency": "AUD",
-   "change": "+0.03",
-   "pct": 1.65,
-   "ytd": 115.12
+   "change": "-0.00",
+   "pct": -0.27,
+   "ytd": 114.53
   },
   {
    "name": "Honyaku Center",
    "symbol": "2483",
-   "price": "1,946",
+   "price": "1,949",
    "currency": "JPY",
-   "change": "-13",
-   "pct": -0.66,
-   "ytd": 2.85
+   "change": "+3",
+   "pct": 0.15,
+   "ytd": 3.01
   },
   {
    "name": "ZOO Digital",
@@ -41,20 +41,20 @@
   {
    "name": "MetaReal",
    "symbol": "6182",
-   "price": "378",
+   "price": "373",
    "currency": "JPY",
    "change": "-5",
-   "pct": -1.31,
-   "ytd": -11.68
+   "pct": -1.32,
+   "ytd": -12.85
   },
   {
    "name": "AI Media",
    "symbol": "AIM",
-   "price": "0.220",
+   "price": "0.225",
    "currency": "AUD",
    "change": "+0.005",
-   "pct": 2.33,
-   "ytd": -72.5
+   "pct": 2.27,
+   "ytd": -71.88
   },
   {
    "name": "VQS",
@@ -68,29 +68,29 @@
   {
    "name": "Crestec",
    "symbol": "7812",
-   "price": "2,647",
+   "price": "2,674",
    "currency": "JPY",
-   "change": "+101",
-   "pct": 3.97,
-   "ytd": 32.35
+   "change": "+27",
+   "pct": 1.02,
+   "ytd": 33.7
   },
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.0614",
+   "price": "0.0699",
    "currency": "USD",
-   "change": "-0.0119",
-   "pct": -16.29,
-   "ytd": -73.31
+   "change": "+0.0085",
+   "pct": 13.92,
+   "ytd": -69.6
   },
   {
    "name": "MSCI World",
    "symbol": "URTH",
-   "price": "197.25",
+   "price": "198.31",
    "currency": "USD",
-   "change": "+0.00",
-   "pct": 0.0,
-   "ytd": 5.76
+   "change": "+1.47",
+   "pct": 0.75,
+   "ytd": 6.33
   }
  ]
 }
