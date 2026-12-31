@@ -1,51 +1,51 @@
 {
- "asof": "2026-12-29",
- "asof_label": "29 Dec 2026",
+ "asof": "2026-12-30",
+ "asof_label": "30 Dec 2026",
  "items": [
   {
    "name": "RWS",
    "symbol": "RWS",
-   "price": "130.70",
+   "price": "131.30",
    "currency": "GBp",
-   "change": "+3.00",
-   "pct": 2.35,
-   "ytd": 54.49
+   "change": "+0.60",
+   "pct": 0.46,
+   "ytd": 55.2
   },
   {
    "name": "Appen",
    "symbol": "APX",
-   "price": "1.81",
+   "price": "1.80",
    "currency": "AUD",
-   "change": "+0.01",
-   "pct": 0.84,
-   "ytd": 110.47
+   "change": "-0.01",
+   "pct": -0.55,
+   "ytd": 109.3
   },
   {
    "name": "Honyaku Center",
    "symbol": "2483",
-   "price": "2,049",
+   "price": "2,105",
    "currency": "JPY",
-   "change": "+36",
-   "pct": 1.79,
-   "ytd": 8.3
+   "change": "+56",
+   "pct": 2.73,
+   "ytd": 11.26
   },
   {
    "name": "ZOO Digital",
    "symbol": "ZOO",
    "price": "13.50",
    "currency": "GBp",
-   "change": "+0.25",
-   "pct": 1.89,
+   "change": "+0.00",
+   "pct": 0.0,
    "ytd": 35.0
   },
   {
    "name": "MetaReal",
    "symbol": "6182",
-   "price": "399",
+   "price": "402",
    "currency": "JPY",
-   "change": "+23",
-   "pct": 6.12,
-   "ytd": -6.78
+   "change": "+3",
+   "pct": 0.75,
+   "ytd": -6.07
   },
   {
    "name": "AI Media",
@@ -68,29 +68,29 @@
   {
    "name": "Crestec",
    "symbol": "7812",
-   "price": "1,397",
+   "price": "1,400",
    "currency": "JPY",
-   "change": "-2",
-   "pct": -0.14,
-   "ytd": 39.7
+   "change": "+3",
+   "pct": 0.21,
+   "ytd": 40.0
   },
   {
    "name": "OneMeta",
    "symbol": "ONEI",
-   "price": "0.0912",
+   "price": "0.0942",
    "currency": "USD",
-   "change": "+0.0258",
-   "pct": 39.34,
-   "ytd": -60.33
+   "change": "+0.0030",
+   "pct": 3.31,
+   "ytd": -59.02
   },
   {
    "name": "MSCI World",
    "symbol": "URTH",
-   "price": "198.66",
+   "price": "197.10",
    "currency": "USD",
-   "change": "-1.22",
-   "pct": -0.61,
-   "ytd": 6.51
+   "change": "-1.56",
+   "pct": -0.79,
+   "ytd": 5.68
   }
  ]
 }
